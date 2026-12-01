@@ -1,0 +1,9 @@
+project: savantenvs/x-tools
+target: fuzz_crc
+cmds:
+  - cmd: /mayhem/fuzz_crc
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_crc/testsuite
